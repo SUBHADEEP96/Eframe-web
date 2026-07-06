@@ -1,0 +1,73 @@
+{
+  "source": "https://www.eframe.in/assets/css/main.css",
+  "colorsByFrequency": [
+    {
+      "value": "#fff",
+      "count": 3
+    },
+    {
+      "value": "#222",
+      "count": 1
+    },
+    {
+      "value": "#005ca8",
+      "count": 1
+    },
+    {
+      "value": "#f6c500",
+      "count": 1
+    },
+    {
+      "value": "#000",
+      "count": 1
+    },
+    {
+      "value": "#111",
+      "count": 1
+    }
+  ],
+  "fontFamiliesByFrequency": [
+    {
+      "value": "Arial, sans-serif",
+      "count": 1
+    }
+  ],
+  "imports": [],
+  "fontFaceRules": [],
+  "cssVariables": [],
+  "borderRadiusValues": [
+    {
+      "value": "4px",
+      "count": 1
+    }
+  ],
+  "boxShadowValues": [],
+  "transitionValues": [
+    {
+      "value": "all .3s ease",
+      "count": 1
+    }
+  ],
+  "likelyThemeMapping": {
+    "primary": "#222",
+    "secondary": "#222",
+    "accent": "#005ca8",
+    "background": "#fff",
+    "foreground": "#222",
+    "muted": "#fff",
+    "border": "#dddddd",
+    "footer": "#000",
+    "header": "#fff"
+  },
+  "oklchMapping": {
+    "primary": "oklch(0.252 0.000 89.876)",
+    "secondary": "oklch(0.252 0.000 89.876)",
+    "accent": "oklch(0.473 0.142 252.183)",
+    "background": "oklch(1.000 0.000 89.876)",
+    "foreground": "oklch(0.252 0.000 89.876)",
+    "muted": "oklch(1.000 0.000 89.876)",
+    "border": "oklch(0.898 0.000 89.876)",
+    "footer": "oklch(0.000 0.000 0.000)",
+    "header": "oklch(1.000 0.000 89.876)"
+  }
+}

@@ -1,0 +1,29 @@
+[
+  {
+    "originalUrl": "https://www.eframe.in/img/eframe-profile.pdf",
+    "localPath": "/eframe-assets/eframe-profile.pdf",
+    "type": "pdf",
+    "sourcePage": "manual public profile URL; download failed in environment",
+    "suggestedAlt": "Eframe company profile PDF",
+    "width": "",
+    "height": ""
+  },
+  {
+    "originalUrl": "local fallback generated because eframe.in fetch failed",
+    "localPath": "/eframe-assets/eframe-logo-placeholder.svg",
+    "type": "logo",
+    "sourcePage": "local build fallback",
+    "suggestedAlt": "Eframe Infomedia logo placeholder",
+    "width": "180",
+    "height": "54"
+  },
+  {
+    "originalUrl": "local fallback generated because eframe.in fetch failed",
+    "localPath": "/eframe-assets/eframe-hero-placeholder.svg",
+    "type": "hero",
+    "sourcePage": "local build fallback",
+    "suggestedAlt": "Creative technology hero visual placeholder",
+    "width": "1400",
+    "height": "900"
+  }
+]
